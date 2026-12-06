@@ -147,7 +147,8 @@ The 2:1 Multiplexer and 1:2 Demultiplexer were realized using Verilog HDL:
 The design was compiled and simulated using Synopsys VCS, and the functionality was verified using DVE waveform analysis, matching the expected truth table.
 
 ## Output
-![Uploading WhatsApp Image 2026-11-04 at 2.50.08 PM (5).jpeg…]()
+<img width="1600" height="900" alt="ex 4" src="https://github.com/user-attachments/assets/4f1e8509-988a-41e4-94f9-71902be5ecfc" />
+
 ## Viva-Voce Questions
 
 •	What is a Multiplexer, and why is it called a 'data selector'?
