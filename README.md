@@ -148,9 +148,6 @@ The design was compiled and simulated using Synopsys VCS, and the functionality 
 
 ## Output
 ![Uploading WhatsApp Image 2026-11-04 at 2.50.08 PM (5).jpeg…]()
-![Uploading WhatsApp Image 2026-11-04 at 2.50.08 PM.jpeg…]()
-
-
 ## Viva-Voce Questions
 
 •	What is a Multiplexer, and why is it called a 'data selector'?
